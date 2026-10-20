@@ -25,11 +25,11 @@ It combines multiple datasets and intelligent models to provide accurate, data-d
 ## 🧰 Tech Stack
 
 - Python  
-- Scikit-learn, TensorFlow / Keras  
+- Scikit-learn, TensorFlow  
 - Pandas, NumPy  
 - OpenCV  
-- Flask / FastAPI (if used)  
-- HTML, CSS, JavaScript / React (if used)  
+- FastAPI 
+- HTML, CSS, JavaScript
 
 ---
 
